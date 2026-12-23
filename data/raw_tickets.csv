@@ -1,0 +1,307 @@
+Ticket ID,Date Opened,Date Closed,Category,Priority,Status,Team,Region,SLA Target (hrs),Escalated,CSAT
+TKT-1103,2026-09-01 03:30,2026-09-01 18:00,Account,Medium,Closed tickets,Service Desk,Hyderabad,24,No,5
+TKT-1197,2026-09-01 04:45,2026-09-01 08:39,Network,High,Closed tickets,Network Ops,Bengaluru,8,No,4
+TKT-1073,2026-09-02 02:45,2026-09-02 13:57,Data/Report,Low,Closed tickets,Data Ops,Remote,48,No,5
+TKT-1164,2026-09-02 04:00,2026-09-02 06:30,Account,High,Closed tickets,Service Desk,Remote,8,No,5
+TKT-1277,2026-09-02 09:45,2026-09-02 13:45,Access,High,Closed tickets,Service Desk,Pune,8,No,4
+TKT-1147,2026-09-03 01:45,2026-09-03 22:57,Application,Low,Closed tickets,App Support,Pune,48,No,5
+TKT-1189,2026-09-03 08:45,2026-09-03 23:03,Data/Report,Low,Closed tickets,Data Ops,Pune,48,No,
+TKT-1235,2026-09-03 09:00,2026-09-03 11:42,Access,High,Closed tickets,Service Desk,Bengaluru,8,No,5
+TKT-1036,2026-09-04 00:15,2026-09-04 17:15,Account,Medium,Closed tickets,Service Desk,Remote,24,No,5
+TKT-1256,2026-09-04 04:00,2026-09-04 12:00,Data/Report,Medium,Closed tickets,Data Ops,Hyderabad,24,No,5
+TKT-1211,2026-09-04 09:15,2026-09-04 16:21,Application,Medium,Closed tickets,App Support,Hyderabad,24,No,5
+TKT-1031,2026-09-05 01:45,2026-09-05 19:15,Network,Medium,Closed tickets,Network Ops,Pune,24,No,5
+TKT-1279,2026-09-05 06:30,2026-09-05 08:54,Hardware,Critical,Closed tickets,Field Support,Pune,4,No,
+TKT-1159,2026-09-06 04:00,2026-09-06 15:24,Network,Medium,Closed tickets,Network Ops,Pune,24,No,5
+TKT-1241,2026-09-06 07:30,2026-09-06 22:48,Network,High,Closed tickets,Network Ops,Pune,8,No,3
+TKT-1101,2026-09-07 02:15,2026-09-07 03:15,Hardware,Critical,Closed tickets,Field Support,Bengaluru,4,No,5
+TKT-1228,2026-09-07 06:30,2026-09-07 20:18,hardware,Medium,Closed tickets,Field Support,Hyderabad,24,No,4
+TKT-1038,2026-09-07 08:15,2026-09-07 09:27,Account,High,Closed tickets,Service Desk,Remote,8,No,5
+TKT-1254,2026-09-08 01:30,2026-09-10 04:48,Network,Medium,Closed tickets,Network Ops,Bengaluru,24,No,
+TKT-1088,2026-09-08 06:30,2026-09-08 13:48,Access,High,Closed tickets,Service Desk,Bengaluru,8,No,4
+TKT-1021,2026-09-08 08:00,2026-09-08 08:30,Data/Report,Critical,Closed tickets,Data Ops,Remote,4,No,4
+TKT-1124,2026-09-09 01:45,2026-09-09 04:57,Application,Critical,Closed tickets,App Support,Pune,4,Yes,5
+TKT-1100,2026-09-09 02:00,2026-09-09 09:12,Access,Medium,Closed tickets,Service Desk,Bengaluru,24,No,5
+TKT-1252,2026-09-09 03:45,2026-09-09 06:45,Data/Report,High,Closed tickets,Data Ops,Hyderabad,8,No,5
+TKT-1014,2026-09-09 05:00,2026-09-09 09:12,Application,High,Closed tickets,App Support,Pune,8,No,
+TKT-1173,2026-09-09 07:00,2026-09-09 08:54,Network,High,Closed tickets,Network Ops,Remote,8,No,5
+TKT-1187,2026-09-10 00:00,2026-09-10 12:48,Network,Low,Closed tickets,Network Ops,Bengaluru,48,Yes,5
+TKT-1116,2026-09-10 04:00,2026-09-11 15:48,Application,Medium,  Closed tickets ,App Support,Hyderabad,24,No,
+TKT-1261,2026-09-10 05:45,2026-09-10 16:21,Application,High,  Closed tickets ,App Support,Pune,8,No,4
+TKT-1015,2026-09-10 08:15,2026-09-11 09:09,Network,Medium,Closed tickets,Network Ops,Remote,24,No,3
+TKT-1141,2026-09-11 04:15,2026-09-11 13:39,Application,Medium,Closed tickets,App Support,Hyderabad,24,No,5
+TKT-1012,2026-09-11 07:00,,Account,Medium,closed tickets,Service Desk,Remote,24,No,5
+TKT-1196,2026-09-11 09:30,2026-09-12 11:42,Data/Report,Medium,Closed tickets,Data Ops,Bengaluru,24,No,2
+TKT-1249,2026-09-12 03:30,2026-09-12 04:18,Network,Critical,Closed tickets,Network Ops,Remote,4,Yes,
+TKT-1270,2026-09-12 04:45,2026-09-12 05:39,Access,Critical,Closed tickets,Service Desk,Pune,4,Yes,
+TKT-1136,2026-09-12 05:30,2026-09-12 15:54,Hardware,Medium,Closed tickets,Field Support,Pune,24,No,5
+TKT-1003,2026-09-12 06:00,2026-09-11 15:00,Network,High,Closed tickets,Network Ops,Pune,8,No,5
+TKT-1083,2026-09-12 06:00,2026-09-12 09:30,Network,High,Closed tickets,Network Ops,Bengaluru,8,Yes,5
+TKT-1056,2026-09-13 03:30,2026-09-13 12:12,Network,,Closed tickets,Network Ops,Remote,8,Yes,
+TKT-1150,2026-09-13 06:30,2026-09-13 08:24,Data/Report,High,Closed tickets,Data Ops,Remote,8,Yes,5
+TKT-1057,2026-09-14 00:30,2026-09-16 07:54,Application,Medium,Closed tickets,App Support,Bengaluru,24,No,2
+TKT-1245,2026-09-14 03:15,2026-09-15 10:09,Network,Low,Closed tickets,Network Ops,Remote,48,No,
+TKT-1300,2026-09-14 07:15,2026-09-14 20:57,Application,Medium,Closed tickets,App Support,Remote,24,No,5
+TKT-1105,2026-09-15 06:00,2026-09-15 14:42,Account,High,Closed tickets,Service Desk,Hyderabad,8,No,2
+TKT-1082,2026-09-15 07:00,2026-09-19 15:00,Access,Low,Closed tickets,Service Desk,Pune,48,No,
+TKT-1239,2026-09-16 00:30,2026-09-16 05:06,Data/Report,High,Closed tickets,Data Ops,Hyderabad,8,No,5
+TKT-1214,2026-09-16 03:30,2026-09-16 08:06,Access,Medium,Closed tickets,Service Desk,Hyderabad,24,No,5
+TKT-1275,2026-09-16 07:15,2026-09-16 09:09,Account,High,Closed tickets,Service Desk,Hyderabad,8,Yes,5
+TKT-1232,2026-09-16 09:45,2026-09-17 19:57,Network,Medium,Closed tickets,Network Ops,Pune,24,No,4
+TKT-1027,2026-09-17 00:30,2026-09-16 14:30,Network,Low,Closed tickets,Network Ops,Remote,48,No,5
+TKT-1251,2026-09-17 03:45,2026-09-18 12:09,Network,Medium,Closed tickets,Network Ops,Bengaluru,24,No,
+TKT-1139,2026-09-17 05:00,2026-09-17 08:36,Application,Medium,Closed tickets,App Support,Hyderabad,24,No,5
+TKT-1145,2026-09-17 05:00,2026-09-17 19:00,Network,Medium,Closed tickets,Network Ops,Remote,24,No,5
+TKT-1260,2026-09-17 05:15,2026-09-20 02:27,Account,Low,Closed tickets,Service Desk,Pune,48,No,
+TKT-1104,2026-09-17 06:15,2026-09-21 22:21,Application,Low,Closed tickets,App Support,Pune,48,No,3
+TKT-1127,2026-09-18 00:30,2026-09-19 08:42,Application,Low,Closed tickets,App Support,Bengaluru,48,No,
+TKT-1160,2026-09-18 01:15,2026-09-19 00:27,Network,Medium,Closed tickets,Network Ops,Bengaluru,24,No,5
+TKT-1058,2026-09-20 02:30,2026-09-20 06:12,Access,High,Closed tickets,Service Desk,Remote,8,No,
+TKT-1020,2026-09-20 03:30,2026-09-20 05:42,Access,Critical,Closed tickets,Service Desk,Hyderabad,4,No,5
+TKT-1011,2026-09-20 05:15,2026-09-21 15:51,Application,Medium,Closed tickets,App Support,Bengaluru,24,No,
+TKT-1096,2026-09-20 07:00,2026-09-20 09:18,Access,High,Closed tickets,Service Desk,Pune,8,No,5
+TKT-1169,2026-09-20 07:30,2026-09-21 02:42,Network,,Closed tickets,Network Ops,Bengaluru,24,No,5
+TKT-1288,2026-09-20 08:15,2026-09-23 02:09,Data/Report,Low,Closed tickets,Data Ops,Remote,48,No,2
+TKT-1238,2026-09-21 07:30,2026-09-22 09:48,Application,Medium,Closed tickets,App Support,Pune,24,No,
+TKT-1217,2026-09-22 01:00,2026-09-22 02:12,Data/Report,High,Closed tickets,Data Ops,Bengaluru,8,No,5
+TKT-1296,2026-09-22 01:00,2026-09-22 15:18,Network,High,Closed tickets,Network Ops,Pune,8,No,
+TKT-1076,2026-09-22 02:00,2026-09-23 07:54,Application,Medium,Closed tickets,App Support,Remote,24,No,3
+TKT-1019,2026-09-22 06:00,2026-09-22 11:54,Account,High,Closed tickets,Service Desk,Remote,8,No,
+TKT-1047,2026-09-22 09:00,2026-09-21 19:00,Hardware,High,Closed tickets,Field Support,Remote,8,No,
+TKT-1142,2026-09-22 09:30,2026-09-23 02:00,Data/Report,Medium,Closed tickets,Data Ops,Remote,24,No,4
+TKT-1259,2026-09-23 07:00,2026-09-23 08:30,Access,High,Closed tickets,Service Desk,Hyderabad,8,Yes,
+TKT-1064,2026-09-23 07:45,2026-09-23 11:51,Account,High,Closed tickets,Service Desk,Pune,8,No,5
+TKT-1166,2026-09-23 09:45,2026-09-23 17:33,Data/Report,Medium,Closed tickets,Data Ops,Remote,24,No,5
+TKT-1253,2026-09-24 04:30,2026-09-24 13:36,Application,High,Closed tickets,App Support,Remote,8,No,
+TKT-1052,2026-09-24 07:15,2026-09-24 10:39,Network,High,Closed tickets,network ops,Bengaluru,8,No,5
+TKT-1269,2026-09-25 06:30,2026-09-25 08:42,Hardware,High,Closed tickets,Field Support,Remote,8,No,4
+TKT-1033,2026-09-25 06:45,2026-09-26 20:27,Hardware,Low,Closed tickets,Field Support,Hyderabad,48,No,5
+TKT-1281,2026-09-25 07:15,2026-09-25 15:51,Account,Medium,Closed tickets,Service Desk,Bengaluru,24,No,5
+TKT-1081,2026-09-26 02:30,2026-09-28 20:48,Application,Low,Closed tickets,App Support,Pune,48,No,3
+TKT-1244,2026-09-26 08:15,2026-09-27 18:33,Access,Low,Closed tickets,Service Desk,Pune,48,Yes,5
+TKT-1265,2026-09-27 03:00,2026-09-28 07:00,Network,Medium,Closed tickets,Network Ops,Remote,24,No,3
+TKT-1025,2026-09-27 04:45,2026-09-28 13:15,Network,Low,Closed tickets,Network Ops,Remote,48,No,5
+TKT-1184,2026-09-27 05:30,2026-09-27 19:06,Network,Medium,Closed tickets,network ops,Remote,24,No,
+TKT-1220,2026-09-27 09:30,2026-09-27 19:18,Data/Report,Medium,Closed tickets,Data Ops,Bengaluru,24,No,
+TKT-1225,2026-09-28 06:15,2026-09-28 09:39,Application,High,Closed tickets,App Support,Pune,8,Yes,
+TKT-1013,2026-09-28 08:15,2026-09-29 05:57,Hardware,Medium,Closed tickets,Field Support,Hyderabad,24,No,5
+TKT-1068,2026-09-29 01:45,2026-09-29 05:21,Account,Medium,Closed tickets,Service Desk,Hyderabad,24,No,5
+TKT-1029,2026-09-29 03:45,2026-10-02 08:33,Network,Low,Closed tickets,Network Ops,Bengaluru,48,No,3
+TKT-1262,2026-09-29 09:15,2026-09-30 00:21,Network,,Closed tickets,Network Ops,Remote,24,Yes,5
+TKT-1053,2026-10-01 06:45,2026-10-01 12:21,Application,High,Closed tickets,App Support,Hyderabad,8,Yes,5
+TKT-1234,2026-10-01 07:00,2026-10-03 01:54,Application,,Closed tickets,App Support,Bengaluru,48,No,
+TKT-1167,2026-10-01 07:30,2026-10-01 13:12,Account,High,Closed tickets,Service Desk,Hyderabad,8,Yes,5
+TKT-1125,2026-10-01 09:45,2026-10-01 19:57,Access,Medium,Closed tickets,Service Desk,Bengaluru,24,No,5
+TKT-1146,2026-10-02 02:30,2026-10-02 08:06,Account,Medium,Closed tickets,Service Desk,Remote,24,No,5
+TKT-1157,2026-10-02 04:30,2026-10-03 09:18,Network,Low,Closed tickets,Network Ops,Remote,48,No,5
+TKT-1176,2026-10-02 07:30,2026-10-03 16:18,Access,,Closed tickets,Service Desk,Bengaluru,8,No,4
+TKT-1129,2026-10-03 00:15,2026-10-03 09:57,Network,Low,Closed tickets,Network Ops,Remote,48,No,5
+TKT-1077,2026-10-03 00:45,2026-10-03 04:51,Account,Medium,Closed tickets,Service Desk,Pune,24,No,5
+TKT-1120,2026-10-03 00:45,2026-10-04 00:09,Data/Report,Medium,Closed tickets,Data Ops,Hyderabad,24,No,5
+TKT-1055,2026-10-03 03:00,2026-10-03 09:54,Hardware,High,Closed tickets,,Pune,8,No,5
+TKT-1091,2026-10-04 00:15,2026-10-05 04:09,Hardware,Medium,Closed tickets,,Remote,24,No,2
+TKT-1153,2026-10-04 09:15,2026-10-04 14:09,Hardware,Medium,Closed tickets,Field Support,Hyderabad,24,No,
+TKT-1242,2026-10-05 01:30,2026-10-05 06:06,  Access ,Medium,Closed tickets,Service Desk,Bengaluru,24,No,5
+TKT-1165,2026-10-05 03:00,2026-10-06 19:54,Network,Medium,Closed tickets,,Hyderabad,24,Yes,3
+TKT-1257,2026-10-05 08:00,2026-10-05 11:18,Hardware,Low,Closed tickets,  Field Support ,Pune,48,No,5
+TKT-1090,2026-10-06 02:15,2026-10-06 11:09,Application,Medium,Closed tickets,App Support,Hyderabad,24,No,4
+TKT-1030,2026-10-06 05:45,2026-10-07 06:09,Hardware,Low,Closed tickets,Field Support,Pune,48,No,5
+TKT-1283,2026-10-06 05:45,2026-10-06 18:15,Application,Medium,Closed tickets,App Support,Pune,24,No,
+TKT-1280,2026-10-06 07:00,2026-10-06 08:06,Account,High,Closed tickets,Service Desk,Bengaluru,8,No,
+TKT-1183,2026-10-07 06:45,2026-10-07 16:45,Application,Medium,Closed tickets,App Support,Pune,24,No,5
+TKT-1267,2026-10-08 00:30,2026-10-08 01:36,Network,High,Closed tickets,Network Ops,Pune,8,Yes,4
+TKT-1185,2026-10-08 02:15,2026-10-10 03:09,Network,Medium,Closed tickets,Network Ops,Remote,24,No,3
+TKT-1289,2026-10-08 04:45,2026-10-09 19:21,Network,Medium,Closed tickets,Network Ops,Pune,24,No,3
+TKT-1274,2026-10-09 01:45,2026-10-09 10:57,Account,Medium,Closed tickets,Service Desk,Hyderabad,24,No,5
+TKT-1287,2026-10-09 01:45,2026-10-12 01:21,Access,Low,Closed tickets,Service Desk,Hyderabad,48,No,3
+TKT-1248,2026-10-10 07:30,2026-10-10 14:48,Data/Report,High,Closed tickets,,Hyderabad,8,No,5
+TKT-1282,2026-10-10 08:45,2026-10-11 19:15,Access,Low,Closed tickets,Service Desk,Hyderabad,48,No,
+TKT-1054,2026-10-10 09:30,2026-10-10 22:18,Application,Medium,Closed tickets,App Support,Pune,24,No,5
+TKT-1230,2026-10-11 05:30,2026-10-11 19:36,Access,Medium,Closed tickets,Service Desk,Bengaluru,24,No,5
+TKT-1074,2026-10-11 07:00,2026-10-11 15:42,Application,High,Closed tickets,App Support,Bengaluru,8,Yes,2
+TKT-1247,2026-10-11 07:30,2026-10-12 21:18,Network,Low,Closed tickets,Network Ops,Remote,48,No,5
+TKT-1195,2026-10-12 00:30,2026-10-12 06:12,Data/Report,Medium,Closed tickets,Data Ops,Remote,24,No,5
+TKT-1051,2026-10-12 03:00,2026-10-13 22:54,Network,Medium,Closed tickets,Network Ops,Pune,24,No,3
+TKT-1162,2026-10-12 04:00,2026-10-12 07:42,Account,High,Closed tickets,Service Desk,Hyderabad,8,No,
+TKT-1171,2026-10-12 08:45,2026-10-12 12:21,Access,High,Closed tickets,Service Desk,Remote,8,No,5
+TKT-1113,2026-10-13 01:45,2026-10-20 12:15,Network,Medium,Closed tickets,Network Ops,Hyderabad,24,No,4
+TKT-1089,2026-10-13 03:15,2026-10-13 14:03,Data/Report,High,Closed tickets,Data Ops,Bengaluru,8,No,3
+TKT-1130,2026-10-14 02:45,2026-10-15 04:27,Hardware,Medium,Closed tickets,Field Support,Hyderabad,24,No,3
+TKT-1045,2026-10-14 06:30,2026-10-15 04:00,Hardware,Low,Closed tickets,  Field Support ,Hyderabad,48,Yes,5
+TKT-1208,2026-10-15 00:45,2026-10-15 06:57,Access,Medium,Closed tickets,Service Desk,Bengaluru,24,No,5
+TKT-1284,2026-10-15 02:30,2026-10-15 12:12,Hardware,Medium,Closed tickets,Field Support,Hyderabad,24,No,5
+TKT-1114,2026-10-15 04:45,2026-10-15 07:39,Access,Medium,Closed tickets,Service Desk,Bengaluru,24,No,5
+TKT-1264,2026-10-15 05:15,2026-10-20 16:15,Application,Low,Closed tickets,App Support,Pune,48,No,2
+TKT-1213,2026-10-15 05:45,2026-10-17 12:15,Application,Low,Closed tickets,App Support,Pune,48,No,3
+TKT-1102,2026-10-15 06:00,2026-10-16 01:42,Network,Medium,Closed tickets,Network Ops,Bengaluru,24,Yes,5
+TKT-1098,2026-10-15 08:30,2026-10-15 10:12,Access,High,Closed tickets,Service Desk,Bengaluru,8,No,5
+TKT-1158,2026-10-15 08:30,2026-10-16 19:54,Network,Medium,  Closed tickets ,Network Ops,Pune,24,No,3
+TKT-1049,2026-10-15 08:45,2026-10-15 10:51,Hardware,Critical,Closed tickets,Field Support,Remote,4,No,
+TKT-1198,2026-10-16 08:00,2026-10-16 19:18,Application,Medium,Closed tickets,App Support,Hyderabad,24,No,5
+TKT-1132,2026-10-16 09:45,2026-10-18 16:33,Network,Low,Closed tickets,Network Ops,Hyderabad,48,No,2
+TKT-1200,2026-10-17 04:15,2026-10-18 00:21,Hardware,Medium,Closed tickets,Field Support,Pune,24,No,5
+TKT-1212,2026-10-17 05:15,2026-10-17 21:57,Application,High,Closed tickets,App Support,Bengaluru,8,No,4
+TKT-1206,2026-10-17 08:00,2026-10-17 12:12,Access,High,Closed tickets,Service Desk,Pune,8,No,5
+TKT-1149,2026-10-17 08:30,2026-10-18 00:00,Access,Medium,Closed tickets,Service Desk,Hyderabad,24,No,4
+TKT-1240,2026-10-18 02:30,2026-10-19 17:42,Hardware,Low,Closed tickets,Field Support,Hyderabad,48,No,4
+TKT-1122,2026-10-18 03:00,2026-10-18 13:30,Network,High,Closed tickets,Network Ops,Hyderabad,8,Yes,3
+TKT-1134,2026-10-18 07:00,2026-10-18 19:54,Application,Medium,  Closed tickets ,App Support,Remote,24,No,5
+TKT-1119,2026-10-18 09:45,2026-10-18 14:15,Application,High,Closed tickets,App Support,Hyderabad,8,No,
+TKT-1205,2026-10-19 01:45,2026-10-19 08:39,Account,Medium,Closed tickets,Service Desk,Bengaluru,24,No,5
+TKT-1180,2026-10-19 02:45,2026-10-19 14:39,Network,High,Closed tickets,Network Ops,Hyderabad,8,No,3
+TKT-1203,2026-10-19 04:45,2026-10-19 11:51,Network,Low,Closed tickets,,Hyderabad,48,Yes,
+TKT-1255,2026-10-19 05:45,2026-10-21 12:03,Application,Medium,Closed tickets,APP SUPPORT,Hyderabad,24,No,3
+TKT-1174,2026-10-19 06:00,2026-10-19 23:36,Hardware,Medium,Closed tickets,Field Support,Remote,24,No,5
+TKT-1094,2026-10-19 09:30,,Application,Medium,Closed tickets,App Support,Hyderabad,24,No,
+TKT-1194,2026-10-20 02:00,2026-10-20 15:30,Application,Low,Closed tickets,App Support,Remote,48,No,5
+TKT-1041,2026-10-20 02:15,2026-10-20 12:51,Access,Medium,Closed tickets,Service Desk,Bengaluru,24,No,5
+TKT-1181,2026-10-20 03:30,2026-10-20 09:06,Access,Medium,Closed tickets,Service Desk,Hyderabad,24,No,4
+TKT-1126,2026-10-20 07:00,2026-10-23 00:54,Application,Low,Closed tickets,App Support,Pune,48,No,4
+TKT-1086,2026-10-20 07:30,2026-10-22 00:24,Hardware,Medium,Closed tickets,Field Support,Bengaluru,24,No,3
+TKT-1190,2026-10-21 01:30,2026-10-21 04:30,Account,Medium,Closed tickets,Service Desk,Bengaluru,24,No,
+TKT-1048,2026-10-21 03:00,2026-10-21 15:30,Application,Low,Closed tickets,App Support,Bengaluru,48,No,4
+TKT-1007,2026-10-21 07:15,2026-10-21 14:57,Network,High,Closed tickets,Network Ops,Hyderabad,8,No,5
+TKT-1271,2026-10-21 07:45,2026-10-21 13:21,Data/Report,High,Closed tickets,Data Ops,Pune,8,No,4
+TKT-1044,2026-10-21 09:00,2026-10-22 02:18,Access,Medium,Closed tickets,Service Desk,Pune,24,No,5
+TKT-1037,2026-10-22 03:15,2026-10-22 15:57,Application,Critical,Closed tickets,App Support,Remote,4,Yes,3
+TKT-1017,2026-10-22 05:00,2026-10-22 11:12,Network,High,Closed tickets,Network Ops,Remote,8,Yes,4
+TKT-1168,2026-10-22 08:30,2026-10-23 21:48,Hardware,Medium,Closed tickets,Field Support,Remote,24,No,
+TKT-1222,2026-10-23 00:30,2026-10-23 08:18,Data/Report,High,Closed tickets,Data Ops,Remote,8,No,
+TKT-1016,2026-10-23 03:00,2026-10-23 11:06,Access,Medium,Closed tickets,Service Desk,Bengaluru,24,No,4
+TKT-1293,2026-10-23 09:45,2026-10-24 00:45,Access,Low,Closed tickets,Service Desk,Hyderabad,48,No,5
+TKT-1299,2026-10-24 01:30,2026-10-24 08:12,Application,Medium,Closed tickets,App Support,Bengaluru,24,No,5
+TKT-1163,2026-10-24 02:00,2026-10-24 10:12,Account,Medium,Closed tickets,Service Desk,Bengaluru,24,No,
+TKT-1144,2026-10-24 07:45,2026-10-24 11:51,Access,Medium,Closed tickets,Service Desk,Remote,24,No,
+TKT-1219,2026-10-25 01:15,2026-10-26 14:51,Network,Low,Closed tickets,Network Ops,Hyderabad,48,No,4
+TKT-1093,2026-10-25 01:45,2026-10-26 10:15,Hardware,Medium,Closed tickets,Field Support,Pune,24,No,4
+TKT-1286,2026-10-25 06:30,2026-10-25 10:12,Application,High,Closed tickets,App Support,Pune,8,No,5
+TKT-1207,2026-10-26 01:00,2026-10-26 07:36,Access,High,Closed tickets,Service Desk,Hyderabad,8,No,5
+TKT-1121,2026-10-26 01:15,,Data/Report,Low,Closed tickets,Data Ops,Bengaluru,48,No,3
+TKT-1032,2026-10-26 01:30,2026-10-26 20:42,Application,Medium,Closed tickets,App Support,Hyderabad,24,No,5
+TKT-1010,2026-10-26 02:45,2026-10-26 21:57,Access,Medium,Closed tickets,Service Desk,Hyderabad,24,No,5
+TKT-1095,2026-10-26 07:15,2026-10-27 08:57,Network,Low,Closed tickets,Network Ops,Pune,48,No,5
+TKT-1140,2026-10-26 08:00,2026-10-26 17:12,Data/Report,Medium,Closed tickets,Data Ops,Pune,24,No,5
+TKT-1034,2026-10-26 09:30,2026-10-26 18:48,Application,Medium,Closed tickets,App Support,Hyderabad,24,No,
+TKT-1106,2026-10-26 09:45,2026-10-26 22:39,Application,Medium,CLOSED TICKETS,App Support,Bengaluru,24,No,5
+TKT-1075,2026-10-27 02:30,2026-10-27 05:06,Account,Critical,Closed tickets,Service Desk,Hyderabad,4,No,5
+TKT-1204,2026-10-27 04:00,2026-10-27 13:54,Data/Report,Medium,Closed tickets,Data Ops,Remote,24,No,5
+TKT-1209,2026-10-27 07:30,2026-10-27 08:48,Access,Critical,Closed tickets,Service Desk,Hyderabad,4,No,
+TKT-1272,2026-10-27 07:30,2026-10-27 16:18,Network,High,Closed tickets,Network Ops,Hyderabad,8,No,
+TKT-1112,2026-10-27 08:15,2026-10-28 06:09,Network,Low,Closed tickets,,Bengaluru,48,No,5
+TKT-1059,2026-10-28 07:30,,Data/Report,Low,Closed tickets,Data Ops,Hyderabad,48,No,
+TKT-1177,2026-10-28 09:00,2026-10-28 11:54,Network,Critical,Closed tickets,Network Ops,Hyderabad,4,No,5
+TKT-1111,2026-10-28 09:15,2026-10-28 19:33,Network,Medium,Closed tickets,Network Ops,Remote,24,No,5
+TKT-1128,2026-10-29 00:30,2026-10-29 20:30,Access,Medium,Closed tickets,Service Desk,Remote,24,No,5
+TKT-1078,2026-10-29 04:15,2026-10-29 12:09,Account,Low,Closed tickets,Service Desk,Bengaluru,48,No,5
+TKT-1071,2026-10-29 05:15,2026-10-29 06:21,Account,High,Closed tickets,Service Desk,Remote,8,No,5
+TKT-1069,2026-10-29 08:15,2026-10-31 05:39,Network,Low,Closed tickets,Network Ops,Pune,48,No,5
+TKT-1156,2026-10-29 08:30,2026-11-01 18:48,Application,Medium,Closed tickets,App Support,Hyderabad,24,No,3
+TKT-1023,2026-10-29 09:00,2026-10-29 11:36,Access,High,Closed tickets,Service Desk,Bengaluru,8,No,5
+TKT-1172,2026-10-29 09:00,2026-10-29 21:36,Application,Medium,Closed tickets,App Support,Bengaluru,24,No,5
+TKT-1243,2026-10-30 04:30,2026-10-31 03:54,Network,Medium,Closed tickets,Network Ops,Remote,24,No,5
+TKT-1110,2026-10-30 07:00,2026-11-01 22:36,Access,Low,Closed tickets,Service Desk,Bengaluru,48,No,4
+TKT-1292,2026-10-31 03:00,2026-10-31 12:30,Data/Report,Medium,Closed tickets,Data Ops,Pune,24,No,5
+TKT-1202,2026-11-01 05:15,2026-11-01 12:45,Account,Low,Closed tickets,Service Desk,Pune,48,No,5
+TKT-1294,2026-11-02 01:15,2026-11-02 17:15,Application,Medium,Closed tickets,App Support,Pune,24,No,4
+TKT-1216,2026-11-02 02:15,2026-11-03 03:33,Data/Report,Low,Closed tickets,Data Ops,Remote,48,No,5
+TKT-1223,2026-11-02 02:30,2026-11-03 11:54,Application,Medium,Closed tickets,App Support,Remote,24,No,3
+TKT-1043,2026-11-02 03:30,2026-11-02 05:06,Application,Critical,Closed tickets,App Support,Bengaluru,4,No,5
+TKT-1224,2026-11-02 05:00,2026-11-04 01:12,Data/Report,Low,Closed tickets,Data Ops,Remote,48,No,
+TKT-1297,2026-11-02 05:15,2026-11-03 00:45,Access,Low,Closed tickets,Service Desk,Remote,48,No,
+TKT-1215,2026-11-02 08:15,2026-11-02 17:45,Application,Medium,Closed tickets,App Support,Bengaluru,24,No,5
+TKT-1087,2026-11-02 09:45,2026-11-02 13:51,Account,High,Closed tickets,Service Desk,Pune,8,No,5
+TKT-1266,2026-11-03 06:30,2026-11-03 11:36,Application,High,Closed tickets,App Support,Bengaluru,8,No,4
+TKT-1092,2026-11-04 03:00,2026-11-05 19:48,Hardware,Low,Closed tickets,Field Support,Remote,48,No,5
+TKT-1070,2026-11-04 04:00,2026-11-04 10:48,Network,High,Closed tickets,Network Ops,Remote,8,No,5
+TKT-1290,2026-11-04 04:15,2026-11-04 20:03,Data/Report,Low,Closed tickets,Data Ops,Hyderabad,48,No,5
+TKT-1155,2026-11-04 09:45,2026-11-04 16:51,Data/Report,Medium,Closed tickets,Data Ops,Hyderabad,24,No,5
+TKT-1137,2026-11-05 03:00,2026-11-05 07:36,Account,Medium,Closed tickets,Service Desk,Hyderabad,24,No,5
+TKT-1008,2026-11-05 07:00,2026-11-06 00:54,Hardware,Low,Closed tickets,Field Support,Remote,48,No,5
+TKT-1135,2026-11-06 06:00,2026-11-06 12:48,Network,High,Closed tickets,Network Ops,Remote,8,No,
+TKT-1151,2026-11-06 07:15,2026-11-06 17:45,Application,Medium,Closed tickets,App Support,Pune,24,No,
+TKT-1175,2026-11-07 02:15,2026-11-08 17:27,Data/Report,Medium,Closed tickets,Data Ops,Hyderabad,24,No,3
+TKT-1295,2026-11-07 03:00,2026-11-07 08:18,Hardware,Medium,Closed tickets,Field Support,Pune,24,No,5
+TKT-1170,2026-11-07 07:30,2026-11-07 10:18,Access,Medium,Closed tickets,Service Desk,Hyderabad,24,No,5
+TKT-1107,2026-11-07 08:15,2026-11-07 23:21,Account,High,Closed tickets,Service Desk,Hyderabad,8,No,3
+TKT-1148,2026-11-08 00:00,2026-11-13 09:06,Application,Low,Closed tickets,App Support,Hyderabad,48,No,4
+TKT-1278,2026-11-08 05:45,2026-11-09 06:33,Network,Medium,Closed tickets,Network Ops,Remote,24,No,4
+TKT-1131,2026-11-09 04:30,2026-11-09 06:30,Access,High,Closed tickets,,Bengaluru,8,No,5
+TKT-1193,2026-11-09 09:00,2026-11-09 19:42,Access,Low,Closed tickets,Service Desk,Pune,48,No,
+TKT-1273,2026-11-10 00:45,2026-11-10 18:21,Data/Report,Medium,Closed tickets,Data Ops,Remote,24,No,
+TKT-1018,2026-11-10 01:00,2026-11-11 05:42,Application,,Closed tickets,App Support,Bengaluru,24,No,3
+TKT-1210,2026-11-10 02:30,2026-11-10 23:24,Application,Low,Closed tickets,App Support,Remote,48,No,5
+TKT-1039,2026-11-10 07:15,2026-11-10 17:21,Hardware,Medium,Closed tickets,Field Support,Remote,24,No,
+TKT-1026,2026-11-11 00:00,2026-11-13 12:48,Access,Low,Closed tickets,Service Desk,Remote,48,No,3
+TKT-1002,2026-11-11 03:45,2026-11-14 08:15,Network,Medium,Closed tickets,Network Ops,Bengaluru,24,No,3
+TKT-1179,2026-11-11 07:00,2026-11-13 09:24,Account,Low,Closed tickets,Service Desk,Pune,48,No,3
+TKT-1250,2026-11-11 08:15,2026-11-11 13:15,Access,High,Closed tickets,Service Desk,Hyderabad,8,Yes,
+TKT-1263,2026-11-12 00:15,2026-11-17 21:57,Application,Low,Closed tickets,App Support,Hyderabad,48,No,
+TKT-1192,2026-11-12 01:00,2026-11-15 02:30,Network,Low,Closed tickets,Network Ops,Pune,48,No,
+TKT-1221,2026-11-12 05:30,2026-11-12 20:24,Application,High,Closed tickets,App Support,Hyderabad,8,No,2
+TKT-1218,2026-11-13 01:30,2026-11-13 13:06,Hardware,Low,Closed tickets,Field Support,Hyderabad,48,Yes,5
+TKT-1004,2026-11-13 03:00,2026-11-13 05:24,Access,High,Closed tickets,Service Desk,Remote,8,Yes,5
+TKT-1178,2026-11-13 05:30,2026-11-14 17:06,Network,Low,Closed tickets,Network Ops,Remote,48,No,5
+TKT-1042,2026-11-13 06:45,2026-11-14 09:15,Access,Medium,Closed tickets,Service Desk,Hyderabad,24,No,4
+TKT-1229,2026-11-15 03:45,2026-11-15 12:21,Access,Medium,Closed tickets,Service Desk,Bengaluru,24,No,4
+TKT-1152,2026-11-15 05:45,2026-11-15 15:27,Hardware,High,Closed tickets,Field Support,Remote,8,No,2
+TKT-1182,2026-11-15 08:15,2026-11-15 05:15,Application,Low,Closed tickets,App Support,Pune,48,No,
+TKT-1063,2026-11-16 00:45,2026-11-19 04:45,Hardware,Medium,Closed tickets,Field Support,Bengaluru,24,No,3
+TKT-1117,2026-11-16 06:15,2026-11-21 06:39,Access,Low,Closed tickets,Service Desk,Pune,48,No,3
+TKT-1009,2026-11-16 07:30,2026-11-17 13:18,Account,Low,Closed tickets,Service Desk,Pune,48,No,4
+TKT-1062,2026-11-16 09:30,2026-11-16 21:48,Application,Medium,Closed tickets,App Support,Bengaluru,24,No,5
+TKT-1268,2026-11-16 09:45,2026-11-17 10:57,Hardware,Medium,Closed tickets,Field Support,Hyderabad,24,No,3
+TKT-1108,2026-11-17 02:00,2026-11-17 11:24,Access,Medium,Closed tickets,Service Desk,Pune,24,No,5
+TKT-1099,2026-11-17 04:00,2026-11-17 10:42,Access,Medium,Closed tickets,Service Desk,Remote,24,Yes,
+TKT-1133,2026-11-17 07:00,2026-11-17 11:18,Access,High,Closed tickets,Service Desk,Pune,8,Yes,5
+TKT-1138,2026-11-18 01:00,2026-11-21 04:12,Network,Low,Closed tickets,Network Ops,Bengaluru,48,No,
+TKT-1231,2026-11-18 02:45,2026-11-18 11:45,Network,High,Closed tickets,Network Ops,Hyderabad,8,Yes,
+TKT-1028,2026-11-19 02:15,2026-11-20 21:15,Data/Report,Low,Closed tickets,Data Ops,Remote,48,No,4
+TKT-1201,2026-11-19 06:30,2026-11-21 20:06,Application,Medium,Closed tickets,App Support,Hyderabad,24,No,4
+TKT-1188,2026-11-19 09:45,2026-11-19 13:03,Application,Critical,Closed tickets,App Support,Pune,4,Yes,
+TKT-1080,2026-11-20 01:00,2026-11-21 07:24,Network,Medium,Closed tickets,Network Ops,Hyderabad,24,No,3
+TKT-1276,2026-11-20 02:30,2026-11-21 10:30,Network,Medium,Closed tickets,Network Ops,Remote,24,No,3
+TKT-1040,2026-11-20 03:30,2026-11-20 14:42,Application,Medium,Closed tickets,App Support,Hyderabad,24,No,5
+TKT-1060,2026-11-20 03:30,2026-11-20 09:30,Hardware,High,Closed tickets,Field Support,Bengaluru,8,Yes,5
+TKT-1109,2026-11-20 05:15,2026-11-22 00:09,Application,,Closed tickets,App Support,Pune,24,No,2
+TKT-1143,2026-11-20 08:30,2026-11-20 09:36,Application,High,Closed tickets,App Support,Remote,8,No,5
+TKT-1001,2026-11-21 01:00,2026-11-21 11:00,Hardware,High,Closed tickets,Field Support,Bengaluru,8,Yes,3
+TKT-1298,2026-11-21 04:00,2026-11-21 06:54,Application,Critical,Closed tickets,App Support,Pune,4,No,4
+TKT-1005,2026-11-21 05:15,2026-11-21 16:33,Network,High,Closed tickets,Network Ops,Hyderabad,8,No,4
+TKT-1236,2026-11-21 08:15,2026-11-21 15:21,Network,High,Closed tickets,Network Ops,Pune,8,No,4
+TKT-1285,2026-11-22 03:15,2026-11-26 00:27,Network,Medium,Closed tickets,Network Ops,Pune,24,Yes,3
+TKT-1115,2026-11-22 06:30,2026-11-22 14:18,Access,High,Closed tickets,Service Desk,Hyderabad,8,Yes,
+TKT-1186,2026-11-22 07:45,2026-11-22 09:51,Access,Medium,Closed tickets,Service Desk,Bengaluru,24,No,4
+TKT-1191,2026-11-23 00:00,2026-11-23 19:06,Network,Medium,Closed tickets,Network Ops,Pune,24,No,
+TKT-1046,2026-11-23 01:00,2026-11-23 19:18,Hardware,Low,Closed tickets,Field Support,Pune,48,No,5
+TKT-1085,2026-11-23 06:00,,Access,Low,In Progress,Service Desk,Hyderabad,48,No,
+TKT-1035,2026-11-24 01:30,2026-11-24 07:18,Application,Medium,Closed tickets,App Support,Hyderabad,24,No,5
+TKT-1072,2026-11-24 02:45,,Account,High,In Progress,Service Desk,Remote,8,No,
+TKT-1079,2026-11-24 06:30,2026-11-25 13:12,Access,Low,Closed tickets,  Service Desk ,Hyderabad,48,No,5
+TKT-1066,2026-11-24 08:45,2026-11-24 12:03,Network,High,Closed tickets,Network Ops,Remote,8,No,5
+TKT-1022,2026-11-24 09:30,2026-11-24 13:48,Account,High,Closed tickets,,Bengaluru,8,No,4
+TKT-1065,2026-11-25 01:15,2026-11-27 04:09,Network,Medium,Closed tickets,Network Ops,Bengaluru,24,No,3
+TKT-1097,2026-11-25 01:45,2026-11-26 03:09,Network,Medium,Closed tickets,Network Ops,Bengaluru,24,No,3
+TKT-1024,2026-11-25 08:30,2026-11-25 14:18,Account,High,Closed tickets,Service Desk,Pune,8,No,5
+TKT-1084,2026-11-26 03:45,2026-11-28 04:57,Access,Low,Closed tickets,Service Desk,Pune,48,No,
+TKT-1118,2026-11-26 03:45,2026-11-27 09:51,Application,Medium,Closed tickets,App Support,Hyderabad,24,No,
+TKT-1226,2026-11-27 00:00,2026-11-27 09:06,Access,Medium,Closed tickets,Service Desk,Hyderabad,24,Yes,
+TKT-1161,2026-11-27 02:00,2026-11-27 07:06,Account,Low,Closed tickets,Service Desk,Pune,48,No,
+TKT-1154,2026-11-27 03:00,,Application,Medium,In Progress,App Support,Remote,24,No,
+TKT-1061,2026-11-27 03:30,2026-11-27 13:36,Data/Report,Medium,Closed tickets,Data Ops,Pune,24,No,5
+TKT-1006,2026-11-27 05:00,,Network,Critical,In Progress,Network Ops,Remote,4,Yes,
+TKT-1291,2026-11-27 05:00,2026-11-27 20:48,Network,High,Closed tickets,Network Ops,Bengaluru,8,No,2
+TKT-1199,2026-11-27 06:15,,Access,High,In Progress,Service Desk,Bengaluru,8,Yes,
+TKT-1233,2026-11-28 00:30,2026-11-28 05:30,Access,Medium,Closed tickets,Service Desk,Bengaluru,24,No,5
+TKT-1227,2026-11-28 02:30,,Access,Low,In Progress,Service Desk,Hyderabad,48,No,
+TKT-1258,2026-11-29 05:00,2026-11-29 21:54,Hardware,Medium,Closed tickets,Field Support,Pune,24,No,
+TKT-1246,2026-11-29 05:45,2026-11-29 09:15,Account,High,Closed tickets,Service Desk,Pune,8,Yes,5
+TKT-1237,2026-11-29 06:15,,Access,High,Closed tickets,Service Desk,Bengaluru,8,No,5
+TKT-1067,2026-11-29 07:00,,Access,Medium,Open,Service Desk,Bengaluru,24,No,
+TKT-1050,2026-11-30 02:45,2026-11-30 18:45,Access,Medium,Closed tickets,Service Desk,Pune,24,No,
+TKT-1123,2026-11-30 07:45,2026-12-02 07:27,Application,Low,Closed tickets,App Support,Remote,48,No,5
+TKT-1118,2026-11-26 03:45,2026-11-27 09:51,Application,Medium,Closed tickets,App Support,Hyderabad,24,No,
+TKT-1098,2026-10-15 08:30,2026-10-15 10:12,Access,High,Closed tickets,Service Desk,Bengaluru,8,No,5
+TKT-1076,2026-09-22 02:00,2026-09-23 07:54,Application,Medium,Closed tickets,App Support,Remote,24,No,3
+TKT-1184,2026-09-27 05:30,2026-09-27 19:06,Network,Medium,Closed tickets,network ops,Remote,24,No,
+TKT-1123,2026-11-30 07:45,2026-12-02 07:27,Application,Low,Closed tickets,App Support,Remote,48,No,5
+TKT-1284,2026-10-15 02:30,2026-10-15 12:12,Hardware,Medium,Closed tickets,Field Support,Hyderabad,24,No,5
